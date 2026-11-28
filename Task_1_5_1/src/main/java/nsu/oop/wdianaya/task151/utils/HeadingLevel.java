@@ -1,5 +1,8 @@
 package nsu.oop.wdianaya.task151.utils;
 
+/**
+ * Уровни заголовков.
+ */
 public enum HeadingLevel {
     ONE(1),
     TWO(2),

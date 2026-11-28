@@ -5,12 +5,26 @@ import nsu.oop.wdianaya.task151.utils.HeadingLevel;
 
 import java.util.Objects;
 
+/**
+ * Представляет заголовок в формате Markdown.
+ * <p>
+ * Заголовки обозначаются символами решетки {@code #} в начале строки.
+ * Количество решеток определяет уровень заголовка (от 1 до 6). Уровень задается
+ * с помощью перечисления {@link HeadingLevel}.
+ */
 public class Heading extends Element {
     private static final String SYMBOL_FOR_HEADING = "#";
     private static final String WHITESPACE = " ";
     private final HeadingLevel level;
     private final String text;
 
+    /**
+     * Создает новый заголовок.
+     *
+     * @param level уровень заголовка (от {@code ONE} до {@code SIX})
+     * @param text  текст заголовка
+     * @throws NullPointerException если {@code level} или {@code text} равны {@code null}
+     */
     public Heading(HeadingLevel level, String text) {
         this.level = Objects.requireNonNull(level,
                 "Heading level cannot be null"

@@ -39,7 +39,7 @@ public class Main {
         System.out.println(head.toMarkdown());
 
         try {
-            MarkdownList toDoList = new MarkdownList.MarkdownListBuilder(ListType.UNORDERED)
+            MarkdownList toDoList = new MarkdownList.MarkdownListBuilder(ListType.ORDERED)
                     .addElement(new Task("лаба ООП", true))
                     .addElement(new Task("кр пролог", true))
                     .addElement(new Task("диффуры", false))
