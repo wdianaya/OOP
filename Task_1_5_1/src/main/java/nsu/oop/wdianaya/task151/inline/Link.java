@@ -1,12 +1,10 @@
 package nsu.oop.wdianaya.task151.inline;
 
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет ссылку в формате Markdown.
- * <p>
  * Синтаксис Markdown для ссылки: {@code [текст](url "заголовок")}.
  */
 public class Link extends Element {

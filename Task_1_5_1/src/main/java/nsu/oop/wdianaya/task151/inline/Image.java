@@ -1,12 +1,10 @@
 package nsu.oop.wdianaya.task151.inline;
 
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет изображение в формате Markdown.
- * <p>
  * Синтаксис Markdown для изображения: {@code ![alt-текст](url "заголовок")}.
  * Начинается с восклицательного знака {@code !}, за которым следует
  * альтернативный текст, URL и необязательный заголовок.

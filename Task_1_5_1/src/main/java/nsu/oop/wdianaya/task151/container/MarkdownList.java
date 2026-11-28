@@ -3,16 +3,13 @@ package nsu.oop.wdianaya.task151.container;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 import nsu.oop.wdianaya.task151.utils.ListType;
 
 /**
  * Представляет список в формате Markdown.
- * <p>
  * Поддерживает два вида списков: маркированные (unordered) и нумерованные
  * (ordered). Тип списка задаётся через {@link ListType}.
- * <p>
  * Является контейнером и может содержать в себе
  * любые другие элементы Markdown: текст, картинки, блоки кода, вложенные
  * списки и т.д.

@@ -1,12 +1,10 @@
 package nsu.oop.wdianaya.task151.block;
 
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет блок кода в формате Markdown.
- * <p>
  * Блок кода ограничивается тремя обратными кавычками (backticks) и может
  * содержать необязательный идентификатор языка для подсветки синтаксиса.
  */

@@ -1,12 +1,10 @@
 package nsu.oop.wdianaya.task151.inline;
 
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет задачу (чекбокс) в формате Markdown.
- * <p>
  * Используется внутри списков (например, {@code MarkdownList}) для создания
  * списков задач (To-Do). Синтаксис: {@code [x] Текст} для выполненной
  * задачи и {@code [ ] Текст} для невыполненной.

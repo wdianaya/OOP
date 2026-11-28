@@ -5,14 +5,12 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
-
 import nsu.oop.wdianaya.task151.core.Element;
 import nsu.oop.wdianaya.task151.inline.Text;
 import nsu.oop.wdianaya.task151.utils.TableAlignment;
 
 /**
  * Представляет таблицу в формате Markdown.
- * <p>
  * Таблица состоит из строк, каждая из которых содержит список элементов (ячеек).
  * Количество колонок определяется автоматически по первой добавленной строке.
  * Поддерживает настройку выравнивания для каждой колонки и ограничение
@@ -57,7 +55,6 @@ public class Table extends Element {
 
         /**
          * Добавляет строку в таблицу.
-         * <p>
          * Если это первая добавляемая строка, она задаёт количество колонок
          * для всей таблицы. Все последующие строки обязаны иметь такое же
          * количество ячеек.

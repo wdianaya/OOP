@@ -2,7 +2,6 @@ package nsu.oop.wdianaya.task151;
 
 import java.util.ArrayList;
 import java.util.List;
-
 import nsu.oop.wdianaya.task151.block.CodeBlock;
 import nsu.oop.wdianaya.task151.block.Quote;
 import nsu.oop.wdianaya.task151.container.MarkdownList;
@@ -92,11 +91,10 @@ public class Main {
         try {
             CodeBlock codeBlock = new CodeBlock.CodeBlockBuilder()
                     .withLanguage("java")
-                    .withCode("public class HelloWorld {\n" +
-                            "    public static void main(String[] args) {\n" +
-                            "        System.out.println(\"Hello, Markdown!\");\n" +
-                            "    }\n" +
-                            "}")
+                    .withCode("public class HelloWorld {\n"
+                            + "    public static void main(String[] args) {\n"
+                            + "        System.out.println(\"Hello, Markdown!\");\n"
+                            + "    }\n" + "}")
                     .build();
             System.out.println(codeBlock.toMarkdown());
         } catch (Exception e) {

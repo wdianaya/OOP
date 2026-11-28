@@ -3,12 +3,10 @@ package nsu.oop.wdianaya.task151.block;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет цитату в формате Markdown.
- * <p>
  * Цитата выделяется символом {@code >} в начале каждой строки.
  * Поскольку цитата может содержать несколько абзацев, списков или даже
  * других цитат, этот класс является контейнером

@@ -1,7 +1,6 @@
 package nsu.oop.wdianaya.task151.inline;
 
 import java.util.Objects;
-
 import nsu.oop.wdianaya.task151.core.Element;
 import nsu.oop.wdianaya.task151.utils.HeadingLevel;
 
