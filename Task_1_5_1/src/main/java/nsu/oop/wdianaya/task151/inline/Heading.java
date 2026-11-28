@@ -1,0 +1,47 @@
+package nsu.oop.wdianaya.task151.inline;
+
+import nsu.oop.wdianaya.task151.core.Element;
+import nsu.oop.wdianaya.task151.utils.HeadingLevel;
+
+import java.util.Objects;
+
+public class Heading extends Element {
+    private static final String SYMBOL_FOR_HEADING = "#";
+    private static final String WHITESPACE = " ";
+    private final HeadingLevel level;
+    private final String text;
+
+    public Heading(HeadingLevel level, String text) {
+        this.level = Objects.requireNonNull(level,
+                "Heading level cannot be null"
+        );
+        this.text = Objects.requireNonNull(text,
+                "Heading text cannot be null"
+        );
+    }
+
+    @Override
+    public String toMarkdown() {
+        StringBuilder headString = new StringBuilder();
+        headString.append(SYMBOL_FOR_HEADING.repeat(level.getValue()));
+        headString.append(WHITESPACE);
+        headString.append(text);
+        return headString.toString();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+
+        if (obj == null || getClass() != obj.getClass()) return false;
+
+        Heading heading = (Heading) obj;
+
+        return level == heading.level && Objects.equals(text, heading.text);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(level, text);
+    }
+}
