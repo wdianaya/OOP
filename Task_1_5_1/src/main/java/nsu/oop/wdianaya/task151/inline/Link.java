@@ -1,8 +1,8 @@
 package nsu.oop.wdianaya.task151.inline;
 
-import nsu.oop.wdianaya.task151.core.Element;
-
 import java.util.Objects;
+
+import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет ссылку в формате Markdown.

@@ -1,5 +1,8 @@
 package nsu.oop.wdianaya.task151;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import nsu.oop.wdianaya.task151.block.CodeBlock;
 import nsu.oop.wdianaya.task151.block.Quote;
 import nsu.oop.wdianaya.task151.container.MarkdownList;
@@ -12,9 +15,6 @@ import nsu.oop.wdianaya.task151.inline.Text;
 import nsu.oop.wdianaya.task151.utils.HeadingLevel;
 import nsu.oop.wdianaya.task151.utils.ListType;
 import nsu.oop.wdianaya.task151.utils.TableAlignment;
-
-import java.util.ArrayList;
-import java.util.List;
 
 /**
  * Пример работы программы из условия.

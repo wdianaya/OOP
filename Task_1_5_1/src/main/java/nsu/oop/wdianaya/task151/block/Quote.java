@@ -1,10 +1,10 @@
 package nsu.oop.wdianaya.task151.block;
 
-import nsu.oop.wdianaya.task151.core.Element;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+
+import nsu.oop.wdianaya.task151.core.Element;
 
 /**
  * Представляет цитату в формате Markdown.

@@ -1,14 +1,14 @@
 package nsu.oop.wdianaya.task151.container;
 
-import nsu.oop.wdianaya.task151.core.Element;
-import nsu.oop.wdianaya.task151.inline.Text;
-import nsu.oop.wdianaya.task151.utils.TableAlignment;
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
+
+import nsu.oop.wdianaya.task151.core.Element;
+import nsu.oop.wdianaya.task151.inline.Text;
+import nsu.oop.wdianaya.task151.utils.TableAlignment;
 
 /**
  * Представляет таблицу в формате Markdown.
