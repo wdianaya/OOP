@@ -59,12 +59,16 @@ public class Image extends Element {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
-        if (obj == null || getClass() != obj.getClass()) return false;
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
         Image image = (Image) obj;
-        return Objects.equals(altText, image.altText) &&
-                Objects.equals(url, image.url) &&
-                Objects.equals(title, image.title);
+        return Objects.equals(altText, image.altText)
+                && Objects.equals(url, image.url)
+                && Objects.equals(title, image.title);
     }
 
     @Override

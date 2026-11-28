@@ -168,13 +168,17 @@ public class Table extends Element {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
-        if (obj == null || getClass() != obj.getClass()) return false;
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
         Table table = (Table) obj;
-        return rowLimit == table.rowLimit &&
-                columnCount == table.columnCount &&
-                Objects.equals(rows, table.rows) &&
-                Objects.equals(alignments, table.alignments);
+        return rowLimit == table.rowLimit
+                && columnCount == table.columnCount
+                && Objects.equals(rows, table.rows)
+                && Objects.equals(alignments, table.alignments);
     }
 
     @Override

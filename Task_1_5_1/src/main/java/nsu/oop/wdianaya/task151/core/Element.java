@@ -12,8 +12,8 @@ public abstract class Element {
     abstract public String toMarkdown();
 
     @Override
-    public abstract boolean equals(Object obj);
+    abstract public boolean equals(Object obj);
 
     @Override
-    public abstract int hashCode();
+    abstract public int hashCode();
 }

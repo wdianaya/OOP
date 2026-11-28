@@ -1,13 +1,12 @@
 package nsu.oop.wdianaya.task151.inline;
 
+import java.util.Objects;
+
 import nsu.oop.wdianaya.task151.core.Element;
 import nsu.oop.wdianaya.task151.utils.HeadingLevel;
 
-import java.util.Objects;
-
 /**
  * Представляет заголовок в формате Markdown.
- * <p>
  * Заголовки обозначаются символами решетки {@code #} в начале строки.
  * Количество решеток определяет уровень заголовка (от 1 до 6). Уровень задается
  * с помощью перечисления {@link HeadingLevel}.
@@ -45,9 +44,13 @@ public class Heading extends Element {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
+        if (this == obj) {
+            return true;
+        }
 
-        if (obj == null || getClass() != obj.getClass()) return false;
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
 
         Heading heading = (Heading) obj;
 

@@ -31,7 +31,7 @@ public class CodeBlock extends Element {
     }
 
     /**
-     * Builder для CodeBlock
+     * Builder для CodeBlock.
      */
     public static class CodeBlockBuilder {
         private String code;
@@ -92,11 +92,17 @@ public class CodeBlock extends Element {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
-        if (obj == null || getClass() != obj.getClass()) return false;
+        if (this == obj) {
+            return true;
+        }
+
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+
         CodeBlock that = (CodeBlock) obj;
-        return Objects.equals(code, that.code) &&
-                Objects.equals(language, that.language);
+        return Objects.equals(code, that.code)
+                && Objects.equals(language, that.language);
     }
 
     @Override
