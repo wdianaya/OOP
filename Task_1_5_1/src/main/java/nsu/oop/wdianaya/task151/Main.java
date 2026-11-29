@@ -44,8 +44,8 @@ public class Main {
                     .addElement(new Task("диффуры", false))
                     .build();
             System.out.println(toDoList.toMarkdown());
-        } catch (Exception e) {
-            System.out.println(e.getMessage());
+        } catch (NullPointerException e) {
+            System.err.println("Ошибка переданных данных: " + e.getMessage());
         }
         System.out.println("\n");
     }
@@ -75,8 +75,10 @@ public class Main {
                 }
             }
             System.out.println(tableBuilder.build().toMarkdown());
-        } catch (Exception e) {
-            System.out.println(e.getMessage());
+        } catch (IllegalArgumentException e) {
+            System.err.println("Ошибка валидации таблицы: " + e.getMessage());
+        } catch (NullPointerException e) {
+            System.err.println("Ошибка переданных данных: " + e.getMessage());
         }
         System.out.println("\n");
     }
@@ -97,8 +99,8 @@ public class Main {
                             + "    }\n" + "}")
                     .build();
             System.out.println(codeBlock.toMarkdown());
-        } catch (Exception e) {
-            System.out.println(e.getMessage());
+        } catch (NullPointerException e) {
+            System.err.println("Ошибка переданных данных: " + e.getMessage());
         }
         System.out.println("\n");
     }
@@ -114,8 +116,8 @@ public class Main {
                     "https://labuba.com/lol.jpg",
                     "-");
             System.out.println(image.toMarkdown());
-        } catch (Exception e) {
-            System.out.println(e.getMessage());
+        } catch (NullPointerException e) {
+            System.err.println("Ошибка переданных данных: " + e.getMessage());
         }
         System.out.println("\n");
     }
@@ -133,8 +135,8 @@ public class Main {
                     .addElement(new Text("Некст абзац."))
                     .build();
             System.out.println(quote.toMarkdown());
-        } catch (Exception e) {
-            System.out.println(e.getMessage());
+        } catch (NullPointerException e) {
+            System.err.println("Ошибка переданных данных: " + e.getMessage());
         }
         System.out.println("\n");
     }
